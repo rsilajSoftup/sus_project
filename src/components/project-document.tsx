@@ -21,12 +21,7 @@ const components: Components = {
   ),
   ul: ({ children }) => <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-7">{children}</ul>,
   ol: ({ children }) => <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-7">{children}</ol>,
-  li: ({ children, checked }) =>
-    checked === null || checked === undefined ? (
-      <li>{children}</li>
-    ) : (
-      <li className="list-none">{children}</li>
-    ),
+  li: ({ children }) => <li className="has-[input]:list-none">{children}</li>,
   strong: ({ children }) => <strong className="font-medium text-navy">{children}</strong>,
   em: ({ children }) => <em>{children}</em>,
   hr: () => <hr className="my-10 border-line" />,
