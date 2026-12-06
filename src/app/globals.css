@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fff7ee;
+  --cream-deep: #f4ece0;
+  --teal: #008b99;
+  --teal-deep: #05424d;
+  --teal-mid: #00646e;
+  --navy: #030b24;
+  --ink: #111827;
+  --sand: #b49d7a;
+  --gold: #ffca55;
+  --coral: #ff6161;
+  --muted: #6b7280;
+  --line: #e4d8c8;
+  --white: #ffffff;
+  --background: var(--cream);
+  --foreground: var(--ink);
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-deep: var(--cream-deep);
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
+  --color-teal-mid: var(--teal-mid);
+  --color-navy: var(--navy);
+  --color-ink: var(--ink);
+  --color-sand: var(--sand);
+  --color-gold: var(--gold);
+  --color-coral: var(--coral);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fraunces);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: #008b99;
+  color: #fff7ee;
+}
